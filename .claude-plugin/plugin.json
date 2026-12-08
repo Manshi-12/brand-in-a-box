@@ -1,0 +1,20 @@
+{
+  "name": "brand-in-a-box",
+  "version": "0.1.0",
+  "description": "Business name and vibe in, full brand kit out: profile, voice guide, colour palette, fonts, Canva logo concepts and social kit, all saved to one Notion brand page.",
+  "author": {
+    "name": "Manshi Dwivedi"
+  },
+  "homepage": "https://github.com/Manshi-12/brand-in-a-box",
+  "repository": "https://github.com/Manshi-12/brand-in-a-box",
+  "privacyPolicyUrl": "https://github.com/Manshi-12/brand-in-a-box/blob/main/PRIVACY.md",
+  "license": "MIT",
+  "keywords": [
+    "branding",
+    "brand-kit",
+    "logo",
+    "small-business",
+    "canva",
+    "notion"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "manshi-brand-in-a-box",
+  "description": "Install brand-in-a-box by Manshi Dwivedi: Business name and vibe in, full brand kit out: profile, voice guide, colour palette, fonts, Canva logo concepts and social kit, all saved to one Notion brand page.",
+  "owner": {
+    "name": "Manshi Dwivedi",
+    "url": "https://github.com/Manshi-12"
+  },
+  "plugins": [
+    {
+      "name": "brand-in-a-box",
+      "source": "./",
+      "description": "Business name and vibe in, full brand kit out: profile, voice guide, colour palette, fonts, Canva logo concepts and social kit, all saved to one Notion brand page."
+    }
+  ]
+}
